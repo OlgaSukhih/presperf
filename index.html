@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Present Perfect — ever / never</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            background: #eef2f5;
+            font-family: 'Segoe UI', 'Comic Neue', 'Comic Sans MS', sans-serif;
+            padding: 30px 20px;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 45px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        h1 {
+            font-size: 2.8rem;
+            text-align: center;
+            color: #c0392b;
+            border-bottom: 3px solid #f39c12;
+            padding-bottom: 12px;
+            margin-bottom: 25px;
+        }
+        .rule {
+            background: #fff8e7;
+            border-left: 8px solid #f39c12;
+            border-radius: 20px;
+            padding: 20px;
+            margin-bottom: 25px;
+        }
+        .rule p {
+            font-size: 1.25rem;
+            margin: 8px 0;
+            line-height: 1.4;
+        }
+        .rule strong {
+            color: #e67e22;
+        }
+        .examples {
+            background: #eaf4f5;
+            padding: 12px 18px;
+            border-radius: 18px;
+            margin-top: 10px;
+        }
+        .examples div {
+            font-size: 1.15rem;
+            margin: 5px 0;
+        }
+        .verbs-box {
+            background: #f4f6f9;
+            border-radius: 25px;
+            padding: 18px;
+            margin: 25px 0;
+        }
+        .verbs-box h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+        }
+        .verbs-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+            gap: 8px;
+        }
+        .verb {
+            background: white;
+            border-radius: 35px;
+            padding: 8px 15px;
+            font-size: 1rem;
+            border-left: 5px solid #f1c40f;
+        }
+        .verb .inf { font-weight: bold; color: #8e44ad; display: inline-block; width: 75px; }
+        .verb .past2 { color: #16a085; }
+        .verb .past3 { color: #c0392b; font-weight: bold; }
+        .instruction {
+            background: #d4e6f1;
+            border-radius: 25px;
+            padding: 15px 20px;
+            margin: 20px 0;
+        }
+        .instruction p {
+            font-size: 1.2rem;
+            margin: 5px 0;
+        }
+        .example-block {
+            background: #fef9e0;
+            padding: 10px 15px;
+            border-radius: 20px;
+            margin-top: 10px;
+        }
+        .sentences-list {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin: 20px 0;
+        }
+        .sentence {
+            background: white;
+            border: 2px solid #f0d89e;
+            border-radius: 50px;
+            padding: 14px 22px;
+            font-size: 1.2rem;
+            line-height: 1.5;
+        }
+        .gap-input {
+            width: 220px;
+            padding: 6px 12px;
+            font-size: 1rem;
+            font-family: 'Courier New', monospace;
+            border: 2px solid #f5bc70;
+            border-radius: 40px;
+            text-align: center;
+            margin: 0 5px;
+        }
+        .gap-input:focus {
+            outline: none;
+            border-color: #e67e22;
+        }
+        .buttons {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            margin: 20px 0;
+        }
+        .btn {
+            padding: 10px 30px;
+            font-size: 1.25rem;
+            font-weight: bold;
+            border: none;
+            border-radius: 40px;
+            cursor: pointer;
+        }
+        .btn-check {
+            background: #e67e22;
+            color: white;
+        }
+        .btn-reset {
+            background: #7f8c8d;
+            color: white;
+        }
+        .feedback {
+            background: #ecf0f1;
+            padding: 14px;
+            border-radius: 40px;
+            text-align: center;
+            font-size: 1.15rem;
+            margin-top: 15px;
+        }
+        .correct {
+            background: #ccedd6;
+            border-left: 8px solid #2ecc71;
+        }
+        @media (max-width: 650px) {
+            .gap-input { width: 100%; margin: 8px 0; }
+            .sentence { flex-direction: column; }
+            h1 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>Present Perfect + never, ever</h1>
+
+    <div class="rule">
+        <p><strong>📘 Present Perfect</strong> — жизненный опыт или действие, которое произошло <strong>когда-либо / никогда</strong>.</p>
+        <p>• <strong>ever</strong> = когда-либо (часто в вопросах)<br>• <strong>never</strong> = никогда (частица <strong>not</strong> не нужна!)</p>
+        <p>📌 Формула: <strong>have / has + глагол в 3-й форме (Past Participle)</strong><br>I/you/we/they → <strong>have</strong> &nbsp;&nbsp;|&nbsp;&nbsp; he/she/it → <strong>has</strong></p>
+        <div class="examples">
+            <div>✅ I have never seen a polar bear.</div>
+            <div>✅ Have you ever been to Japan?</div>
+            <div>✅ She has never eaten sushi.</div>
+            <div>✅ We have ever tried bungee jumping.</div>
+        </div>
+    </div>
+
+    <div class="verbs-box">
+        <h3>📖 Неправильные глаголы (1-я, 2-я, 3-я формы)</h3>
+        <div class="verbs-grid" id="verbsGrid"></div>
+    </div>
+
+    <div class="instruction">
+        <p><strong>✏️ Упражнение: вставь пропуск</strong></p>
+        <p>Напиши правильную форму: <strong>have/has + ever/never + глагол в 3-й форме</strong></p>
+        <div class="example-block">
+            📌 <strong>Пример:</strong> «I _____ a ghost.» → правильный ответ: <strong>have never seen</strong>
+        </div>
+    </div>
+
+    <div class="sentences-list" id="sentencesContainer"></div>
+
+    <div class="buttons">
+        <button class="btn btn-check" id="checkBtn">✅ Проверить</button>
+        <button class="btn btn-reset" id="resetBtn">🗑️ Очистить</button>
+    </div>
+    <div id="feedbackMsg" class="feedback">Введи ответы и нажми «Проверить»</div>
+</div>
+
+<script>
+    const verbsList = [
+        { inf: "be", p2: "was/were", p3: "been" },
+        { inf: "see", p2: "saw", p3: "seen" },
+        { inf: "eat", p2: "ate", p3: "eaten" },
+        { inf: "go", p2: "went", p3: "gone" },
+        { inf: "do", p2: "did", p3: "done" },
+        { inf: "have", p2: "had", p3: "had" },
+        { inf: "make", p2: "made", p3: "made" },
+        { inf: "take", p2: "took", p3: "taken" },
+        { inf: "give", p2: "gave", p3: "given" },
+        { inf: "write", p2: "wrote", p3: "written" },
+        { inf: "read", p2: "read", p3: "read" },
+        { inf: "draw", p2: "drew", p3: "drawn" },
+        { inf: "fly", p2: "flew", p3: "flown" },
+        { inf: "swim", p2: "swam", p3: "swum" },
+        { inf: "ride", p2: "rode", p3: "ridden" },
+        { inf: "break", p2: "broke", p3: "broken" },
+        { inf: "speak", p2: "spoke", p3: "spoken" },
+        { inf: "forget", p2: "forgot", p3: "forgotten" },
+        { inf: "find", p2: "found", p3: "found" },
+        { inf: "catch", p2: "caught", p3: "caught" }
+    ];
+
+    // ============================================================
+    // 20 ПОЛНЫХ, ПРАВИЛЬНЫХ ПРЕДЛОЖЕНИЙ
+    // НИКАКОГО МУСОРА ВНУТРИ — ТОЛЬКО ЧИСТЫЙ ТЕКСТ
+    // ============================================================
+    const sentences = [
+        { text: "I _____ a shooting star.", correct: "have ever seen" },
+        { text: "She _____ to London. She really wants to go.", correct: "has never been" },
+        { text: "Have you _____ something very spicy?", correct: "have ever eaten" },
+        { text: "My brother _____ any toy. He is very careful.", correct: "has never broken" },
+        { text: "We _____ camping in the forest.", correct: "have ever gone" },
+        { text: "Tom _____ his homework on time. He is always lazy.", correct: "has never done" },
+        { text: "Has your mum _____ a chocolate cake?", correct: "has ever made" },
+        { text: "They _____ a photo with a famous singer.", correct: "have ever taken" },
+        { text: "I _____ a letter to my grandma.", correct: "have ever written" },
+        { text: "Emma _____ her keys. She is very organized.", correct: "has never forgotten" },
+        { text: "Have you _____ a horse?", correct: "have ever ridden" },
+        { text: "Dad _____ a plane. He is afraid of heights.", correct: "has never flown" },
+        { text: "We _____ in the ocean.", correct: "have ever swum" },
+        { text: "Lucy _____ a beautiful picture.", correct: "has ever drawn" },
+        { text: "My grandpa _____ English. He only knows German.", correct: "has never spoken" },
+        { text: "Has the cat _____ a mouse?", correct: "has ever caught" },
+        { text: "I _____ a four-leaf clover.", correct: "have ever found" },
+        { text: "They _____ flowers to their teacher.", correct: "have ever given" },
+        { text: "Ben _____ a comic book. He hates reading.", correct: "has never read" },
+        { text: "Have the children _____ a real elephant?", correct: "have ever seen" }
+    ];
+
+    function renderVerbs() {
+        const container = document.getElementById('verbsGrid');
+        container.innerHTML = '';
+        verbsList.forEach(v => {
+            const div = document.createElement('div');
+            div.className = 'verb';
+            div.innerHTML = `<span class="inf">${v.inf}</span> → <span class="past2">${v.p2}</span> → <span class="past3">${v.p3}</span>`;
+            container.appendChild(div);
+        });
+    }
+
+    function renderSentences() {
+        const container = document.getElementById('sentencesContainer');
+        container.innerHTML = '';
+        sentences.forEach((item, idx) => {
+            const parts = item.text.split('_____');
+            const div = document.createElement('div');
+            div.className = 'sentence';
+            
+            const span = document.createElement('span');
+            if (parts[0]) span.appendChild(document.createTextNode(parts[0]));
+            
+            const input = document.createElement('input');
+            input.type = 'text';
+            input.placeholder = "have/has + ever/never + V3";
+            input.className = 'gap-input';
+            input.setAttribute('data-idx', idx);
+            span.appendChild(input);
+            
+            if (parts[1]) span.appendChild(document.createTextNode(parts[1]));
+            
+            div.appendChild(span);
+            container.appendChild(div);
+        });
+    }
+
+    function normalize(str) {
+        return str.trim().toLowerCase().replace(/\s+/g, ' ').replace(/[^\w\s]/g, '');
+    }
+
+    function checkAnswers() {
+        const inputs = document.querySelectorAll('.gap-input');
+        let correct = 0;
+        document.querySelectorAll('.sentence').forEach(s => s.classList.remove('correct'));
+        
+        inputs.forEach((input, idx) => {
+            const user = normalize(input.value);
+            const correctAns = normalize(sentences[idx].correct);
+            let ok = (user === correctAns);
+            
+            if (!ok) {
+                const needVerb = sentences[idx].correct.split(' ').slice(2).join(' ');
+                if ((user.includes('ever') || user.includes('never')) && user.includes(needVerb) && (user.includes('have') || user.includes('has'))) {
+                    ok = true;
+                }
+            }
+            
+            if (ok) {
+                correct++;
+                input.closest('.sentence').classList.add('correct');
+            }
+        });
+        
+        const msg = document.getElementById('feedbackMsg');
+        if (correct === sentences.length) {
+            msg.innerHTML = '🎉 Отлично! Все 20 ответов правильные! 🎉';
+        } else {
+            msg.innerHTML = `📊 Правильных ответов: ${correct} из ${sentences.length}. Зелёные предложения — верные.`;
+        }
+    }
+
+    function resetAll() {
+        document.querySelectorAll('.gap-input').forEach(i => i.value = '');
+        document.querySelectorAll('.sentence').forEach(s => s.classList.remove('correct'));
+        document.getElementById('feedbackMsg').innerHTML = '✨ Все поля очищены. Введи свои ответы. ✨';
+    }
+
+    renderVerbs();
+    renderSentences();
+    document.getElementById('checkBtn').onclick = checkAnswers;
+    document.getElementById('resetBtn').onclick = resetAll;
+</script>
+</body>
+</html>
